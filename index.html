@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Tadikonda Mounika | Aspiring Software Engineer</title>
   <meta name="description" content="Portfolio of Tadikonda Mounika – B.Tech CSE (AI & ML) student, Java developer and AI & ML enthusiast." />
-  <meta name="theme-color" content="#1d1b32" />
+  <meta name="theme-color" content="#090b16" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -20,12 +20,11 @@
       </button>
       <nav aria-label="Primary">
         <ul class="nav-menu" id="navMenu">
+          <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
           <li><a href="#skills">Skills</a></li>
-          <li><a href="#education">Education</a></li>
           <li><a href="#projects">Projects</a></li>
-          <li><a href="#certifications">Certifications</a></li>
-          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#resume">Resume</a></li>
           <li><a href="#contact" class="nav-cta">Contact</a></li>
         </ul>
       </nav>
@@ -36,10 +35,15 @@
     <!-- HERO -->
     <section class="hero" id="home">
       <div class="container hero-grid">
-        <div class="hero-text reveal">
-          <p class="eyebrow">Hello, I'm</p>
-          <h1>Tadikonda Mounika</h1>
-          <p class="headline">Aspiring Software Engineer <span class="sep">|</span> Java Developer <span class="sep">|</span> AI &amp; ML Enthusiast</p>
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> AI &amp; Software Engineering</p>
+          <h1><span>Tadikonda</span><span class="hero-name-accent">Mounika<span class="hero-period">.</span></span></h1>
+          <p class="headline">Aspiring Software Engineer <span class="sep">/</span> Java Developer <span class="sep">/</span> AI &amp; ML Enthusiast</p>
+          <div class="hero-rotator" aria-label="Building Intelligent Solutions. Turning Ideas Into Code. Exploring AI. Engineering Software.">
+            <span class="hero-message">Building Intelligent Solutions.</span>
+            <span class="hero-message">Turning Ideas Into Code.</span>
+            <span class="hero-message">Exploring AI. Engineering Software.</span>
+          </div>
           <p class="intro">
             I am a Computer Science and Engineering undergraduate specializing in AI &amp; ML, with knowledge of Java,
             Object-Oriented Programming, SQL, and fundamental Data Structures and Algorithms. I have developed Java
@@ -47,7 +51,7 @@
             I am interested in software engineering and building reliable software.
           </p>
           <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore My Projects</a>
+            <a href="#projects" class="btn btn-primary">Explore My Work <span aria-hidden="true">↗</span></a>
             <a href="assets/Tadikonda_Mounika_Resume.pdf" class="btn btn-outline" download>Download Resume</a>
           </div>
           <ul class="social" aria-label="Social links">
@@ -57,16 +61,38 @@
           </ul>
         </div>
 
-        <div class="hero-visual reveal" aria-hidden="false">
-          <div class="photo-frame">
-            <!-- Replace the placeholder with your photo: <img src="assets/profile.jpg" alt="Tadikonda Mounika" /> -->
-            <div class="photo-placeholder" role="img" aria-label="Profile photo placeholder">
-              <span>TM</span>
+        <div class="hero-visual reveal" aria-label="Code illustration and technical skills">
+          <svg class="network-art" viewBox="0 0 460 460" aria-hidden="true">
+            <path d="M80 105 190 70l92 54 72-12M80 105l42 133 68-168m-68 168 126 78 102-94m-160 16 102-94 72 72m-42-126 42 126 80 38" />
+            <circle cx="80" cy="105" r="5" /><circle cx="190" cy="70" r="5" />
+            <circle cx="282" cy="124" r="5" /><circle cx="354" cy="112" r="5" />
+            <circle cx="122" cy="238" r="5" /><circle cx="248" cy="316" r="5" />
+            <circle cx="350" cy="222" r="5" /><circle cx="430" cy="260" r="5" />
+          </svg>
+          <div class="terminal-window" aria-hidden="true">
+            <div class="terminal-bar">
+              <span class="terminal-dots"><i></i><i></i><i></i></span>
+              <span>intelligent-systems.java</span>
+              <span class="terminal-mark">⌘</span>
+            </div>
+            <div class="terminal-code">
+              <span><i>01</i><b>class</b> IntelligentSystems {</span>
+              <span><i>02</i>  <b>void</b> build() {</span>
+              <span><i>03</i>    explore(<em>"AI"</em>);</span>
+              <span><i>04</i>    engineer(<em>"software"</em>);</span>
+              <span><i>05</i>  }</span>
+              <span><i>06</i>}</span>
             </div>
           </div>
-          <div class="chip chip-1">Java</div>
-          <div class="chip chip-2">RAG</div>
-          <div class="chip chip-3">CGPA 8.91</div>
+          <ul class="skill-orbit" aria-label="Technical skill highlights">
+            <li class="skill-float skill-java">Java</li>
+            <li class="skill-float skill-python">Python</li>
+            <li class="skill-float skill-sql">SQL</li>
+            <li class="skill-float skill-rag">RAG</li>
+            <li class="skill-float skill-langchain">LangChain</li>
+            <li class="skill-float skill-chroma">ChromaDB</li>
+            <li class="skill-float skill-gemini">Gemini</li>
+          </ul>
         </div>
       </div>
     </section>
